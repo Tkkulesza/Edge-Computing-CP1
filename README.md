@@ -1,4 +1,4 @@
-# Monitoramento de Luminosidade com Arduino – Edge Computing CP2
+# Monitoramento de Luminosidade com Arduino – Edge Computing CP1
 
 ## Montagem no Tinkercad
 
